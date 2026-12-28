@@ -1,0 +1,132 @@
+{
+ "NET CVRPTW|dist_km": {
+  "friedman_chi2": 11.639999999999986,
+  "friedman_p": 0.008723836058329,
+  "mean": {
+   "Vyttila": 250.53593022758014,
+   "Edappally": 263.61890954133344,
+   "Kaloor": 258.31827527706264,
+   "Thoppumpady": 263.2601912927581
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 5.221997220865315,
+   "Kaloor": 3.1062790244948957,
+   "Thoppumpady": 5.078816860168356
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Edappally": 0.005859375,
+   "Thoppumpady": 0.01953125,
+   "Kaloor": 0.083984375
+  }
+ },
+ "NET CVRPTW|dur_h": {
+  "friedman_chi2": 6.599999999999994,
+  "friedman_p": 0.085801087400123,
+  "mean": {
+   "Vyttila": 17.27392670831968,
+   "Edappally": 18.14282384799755,
+   "Kaloor": 18.019653453860975,
+   "Thoppumpady": 18.172875820381897
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 5.0301078286929535,
+   "Kaloor": 4.31706558753735,
+   "Thoppumpady": 5.2040808511087056
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Edappally": 0.029296875,
+   "Kaloor": 0.029296875,
+   "Thoppumpady": 0.029296875
+  }
+ },
+ "NFN|dist_km": {
+  "friedman_chi2": 13.799999999999983,
+  "friedman_p": 0.003190421907797346,
+  "mean": {
+   "Vyttila": 316.6005802869343,
+   "Edappally": 332.2192686923192,
+   "Kaloor": 306.9802189269989,
+   "Thoppumpady": 327.2068640417855
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 4.933246929373825,
+   "Kaloor": -3.038642996553109,
+   "Thoppumpady": 3.3500518998539786
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Edappally": 0.251953125,
+   "Thoppumpady": 0.26171875,
+   "Kaloor": 0.26171875
+  }
+ },
+ "NFN|dur_h": {
+  "friedman_chi2": 5.400000000000006,
+  "friedman_p": 0.14474357941485547,
+  "mean": {
+   "Vyttila": 19.07648829941,
+   "Edappally": 19.389166733692466,
+   "Kaloor": 18.961858322349606,
+   "Thoppumpady": 19.40510144621053
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 1.6390775355238585,
+   "Kaloor": -0.6008966391573112,
+   "Thoppumpady": 1.7226081742240495
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Thoppumpady": 0.966796875,
+   "Edappally": 0.966796875,
+   "Kaloor": 0.966796875
+  }
+ },
+ "EUC CVRPTW|dist_km": {
+  "friedman_chi2": 7.319999999999993,
+  "friedman_p": 0.06236833987892695,
+  "mean": {
+   "Vyttila": 276.1395234366714,
+   "Edappally": 283.75143052607905,
+   "Kaloor": 274.9161521751009,
+   "Thoppumpady": 283.7414464739707
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 2.7565438640127615,
+   "Kaloor": -0.44302649846902353,
+   "Thoppumpady": 2.7529282815767164
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Edappally": 0.05859375,
+   "Thoppumpady": 0.07421875,
+   "Kaloor": 0.921875
+  }
+ },
+ "EUC CVRPTW|dur_h": {
+  "friedman_chi2": 6.599999999999994,
+  "friedman_p": 0.085801087400123,
+  "mean": {
+   "Vyttila": 18.10509996393541,
+   "Edappally": 18.168090799107816,
+   "Kaloor": 17.936333180980938,
+   "Thoppumpady": 18.257424429802924
+  },
+  "pct_vs_vyttila": {
+   "Vyttila": 0.0,
+   "Edappally": 0.3479176325890565,
+   "Kaloor": -0.9321505172059097,
+   "Thoppumpady": 0.8413345751801415
+  },
+  "wilcoxon_vs_vyttila_holm": {
+   "Thoppumpady": 0.697265625,
+   "Edappally": 0.75,
+   "Kaloor": 0.75
+  }
+ },
+ "saving_vs_nfn_pct|Vyttila": 20.715562564475352,
+ "saving_vs_nfn_pct|Edappally": 20.384353095785734,
+ "saving_vs_nfn_pct|Kaloor": 15.861717369265653,
+ "saving_vs_nfn_pct|Thoppumpady": 19.140767297237566
+}

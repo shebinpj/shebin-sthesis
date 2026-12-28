@@ -1,0 +1,5 @@
+,No barrier,Railway only,Water only,Water and railway
+No barrier,1.0,7.187404672266632e-32,0.0,0.0
+Railway only,7.187404672266632e-32,1.0,0.0,0.0
+Water only,0.0,0.0,1.0,7.712745517133629e-35
+Water and railway,0.0,0.0,7.712745517133629e-35,1.0

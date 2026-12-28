@@ -1,0 +1,20 @@
+item,value,source
+"Petrol price, Kochi",115.34 INR/l,"fuelpricetoday.in/kochi, 5 Nov 2026"
+"Diesel price, Kochi",104.15 INR/l,"bankbazaar.com and fuelpricetoday.in, 5 Nov 2026"
+"Motorcycle ex-showroom price, Kochi","80,013 INR","bikedekho.com Hero Splendor Plus, Nov 2026"
+Motorcycle claimed economy,70 km/l,bikedekho.com (ARAI)
+Three wheeler ex-showroom price,2.45 lakh INR,91trucks.com Piaggio Ape Xtra LDX (2.45 to 2.55 lakh)
+Three wheeler claimed economy,22.67 km/l,trucks.tractorjunction.com Ape Xtra LDX
+"Van ex-showroom price, Kochi","5,38,800 INR","cardekho.com Eeco Cargo STD, Nov 2026"
+Van claimed economy,20.2 km/l,cardekho.com (ARAI)
+"Third party premium, two wheeler 75 to 150 cc",714 INR/yr,MoRTH TP base premium rules 2022
+"Third party premium, goods three wheeler","4,492 INR/yr",MoRTH TP base premium rules 2022
+"Third party premium, goods vehicle up to 7,500 kg","16,049 INR/yr",MoRTH TP base premium rules 2022
+Own damage premium,2 % of price per year,assumption
+Driver or rider cost,"25,000 INR/month","AmbitionBox Kochi delivery executive range 1.8 to 4.5 lakh/yr; Kerala minimum wage Ernakulam 14,366 INR/month (SGCMS, Aug 2025)"
+Working days and shift,"26 days/month, 9 h",assumption
+Real urban fuel economy,75 % of claimed,assumption
+Maintenance and tyres,0.50 / 1.00 / 1.50 INR/km,assumption (two wheeler / three wheeler / van)
+Depreciation,"5 years, 20 % residual",assumption
+Operating days,310 per year,assumption
+CO2 factor,"2.32 kg/l petrol, 2.70 kg/l diesel",US EPA Emission Factors for Greenhouse Gas Inventories

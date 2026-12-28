@@ -1,0 +1,7 @@
+# Google Colab already provides numpy, pandas, scipy, geopandas, shapely, matplotlib and statsmodels.
+osmnx==2.1.1
+networkx==3.6.1
+ortools==9.15.6755
+rasterio
+scikit-posthocs
+simplekml

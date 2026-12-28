@@ -1,0 +1,30 @@
+{
+ "raw_nodes": 28165,
+ "raw_edges": 65995,
+ "buffer_nodes": 21860,
+ "buffer_edges": 51420,
+ "nodes": 21644,
+ "edges": 51100,
+ "removed_nodes": 216,
+ "n_scc": 70,
+ "undirected_km": 2182.3155403831856,
+ "directed_km": 4180.375829599417,
+ "dead_ends": 6876,
+ "intersections": 14691,
+ "mean_streets_per_node": 2.4252448715579376,
+ "km_by_class_undirected": {
+  "living_street": 95.55,
+  "primary": 87.41,
+  "residential": 1312.74,
+  "secondary": 122.95,
+  "tertiary": 182.16,
+  "trunk": 98.39,
+  "unclassified": 283.11
+ },
+ "oneway_share_len": 0.0440762406725069,
+ "maxspeed_cov_len": 0.13233654809068607,
+ "lanes_cov_len": 0.12549095048197217,
+ "bridge_edges_undirected": 288,
+ "mean_edge_len_m": 83.14216475095952,
+ "median_edge_len_m": 62.649817694540175
+}
